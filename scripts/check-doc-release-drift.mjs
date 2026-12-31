@@ -1,12 +1,12 @@
 export const DOCUMENTED_RELEASES = Object.freeze({
-  Core: '6.7.7',
-  Desktop: '6.7.8',
+  Core: '6.8.1',
+  Desktop: '6.8.2',
   'Web Wallet': 'v2.1.4',
-  Android: 'v6.0.8-f-droid',
+  Android: 'v6.2.0-f-droid',
   Guardian: 'v0.7.11',
   'Conceal API': '0.8.8',
-  'JS Library': 'v0.3.3',
-  'Wallet SDK': 'v0.2.16',
+  'JS Library': 'v0.3.7',
+  'Wallet SDK': 'v0.4.0',
 });
 
 export const OFFICIAL_RELEASE_ENDPOINTS = Object.freeze({
