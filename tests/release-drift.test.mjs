@@ -21,22 +21,21 @@ test('reports only official release tags that differ from the documented snapsho
   assert.deepEqual(
     compareReleaseTags(DOCUMENTED_RELEASES, {
       ...DOCUMENTED_RELEASES,
-      Core: '6.7.8',
+      Core: '6.8.2',
     }),
-    [{ component: 'Core', documentedTag: '6.7.7', latestTag: '6.7.8' }],
+    [{ component: 'Core', documentedTag: '6.8.1', latestTag: '6.8.2' }],
   );
 });
 
 test('uses the exact Task 2 release-tag snapshot', () => {
   assert.deepEqual(DOCUMENTED_RELEASES, {
-    Core: '6.7.7',
-    Desktop: '6.7.8',
-    'Web Wallet': 'v2.1.4',
-    Android: 'v6.0.8-f-droid',
+    Core: '6.8.1',
+    Desktop: '6.8.2',
+    Android: 'v6.2.0-f-droid',
     Guardian: 'v0.7.11',
     'Conceal API': '0.8.8',
-    'JS Library': 'v0.3.3',
-    'Wallet SDK': 'v0.2.16',
+    'JS Library': 'v0.3.7',
+    'Wallet SDK': 'v0.4.0',
   });
 });
 
@@ -53,12 +52,6 @@ test('matches the release monitor map to the wallet and node documentation snaps
           'Desktop',
           '../content/docs/wallets/desktop.mdx',
           /Desktop (\d+\.\d+\.\d+)/,
-        ],
-        [
-          'Web Wallet',
-          '../content/docs/wallets/web.mdx',
-          /Web Wallet (\d+\.\d+\.\d+)/,
-          'v',
         ],
         [
           'Android',

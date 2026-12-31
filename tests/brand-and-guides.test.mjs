@@ -177,10 +177,10 @@ test('provides an executable local-RPC developer quickstart and accurate package
   assert.match(developer, /curl[^\n]+127\.0\.0\.1:16000\/getinfo/);
   assert.match(developer, /\| Project \| Current version \| Distribution \|/);
   assert.match(developer, /conceal-api[^\n]+0\.8\.8[^\n]+npm/i);
-  assert.match(developer, /conceal-lib-js[^\n]+0\.3\.3[^\n]+GitHub Release/i);
+  assert.match(developer, /conceal-lib-js[^\n]+0\.3\.7[^\n]+GitHub Release/i);
   assert.match(
     developer,
-    /conceal-wallet-sdk[^\n]+0\.2\.16[^\n]+GitHub Release/i,
+    /conceal-wallet-sdk[^\n]+0\.4\.0[^\n]+GitHub Release/i,
   );
   const rpcExamples =
     developer.match(/https?:\/\/[^\s)`]+:16000\/getinfo/g) ?? [];
@@ -190,9 +190,9 @@ test('provides an executable local-RPC developer quickstart and accurate package
 test('turns node guidance into an operations handbook', async () => {
   const node = await read('content/docs/run-a-node.mdx');
 
-  assert.match(node, /ccx-cli-macOS-v6\.7\.7\.zip/);
-  assert.match(node, /ccx-cli-ubuntu-2204-v6\.7\.7\.tar\.gz/);
-  assert.match(node, /ccx-cli-ubuntu-2604-v6\.7\.7\.tar\.gz/);
+  assert.match(node, /ccx-cli-macOS-v6\.8\.1\.zip/);
+  assert.match(node, /ccx-cli-ubuntu-2204-v6\.8\.1\.tar\.gz/);
+  assert.match(node, /ccx-cli-ubuntu-2604-v6\.8\.1\.tar\.gz/);
   assert.match(node, /## First start and synchronization/);
   assert.match(node, /## Routine operations/);
   assert.match(node, /Discord|email/);

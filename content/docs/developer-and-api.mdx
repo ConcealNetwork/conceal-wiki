@@ -28,13 +28,13 @@ Read the files at the tag matching your Core release before generating a client 
 
 ## JavaScript and TypeScript projects
 
-Availability checked **5 September 2026**. A repository, npm package, and GitHub Release are different distribution channels; verify the current channel before upgrading.
+Availability checked **31 December 2026**. A repository, npm package, and GitHub Release are different distribution channels; verify the current channel before upgrading.
 
 | Project | Current version | Distribution | Use it for |
 | --- | --- | --- | --- |
 | [conceal-api](https://github.com/ConcealNetwork/conceal-api) | 0.8.8 | [npm registry](https://registry.npmjs.org/conceal-api/0.8.8) | Calling daemon and wallet RPC from Node.js |
-| [conceal-lib-js](https://github.com/ConcealNetwork/conceal-lib-js) | 0.3.3 | [GitHub Release](https://github.com/ConcealNetwork/conceal-lib-js/releases/tag/v0.3.3) tarball | JavaScript and WebAssembly cryptographic primitives |
-| [conceal-wallet-sdk](https://github.com/ConcealNetwork/conceal-wallet-sdk) | 0.2.16 | [GitHub Release](https://github.com/ConcealNetwork/conceal-wallet-sdk/releases/tag/v0.2.16) tarball | A typed wallet SDK built on the library primitives |
+| [conceal-lib-js](https://github.com/ConcealNetwork/conceal-lib-js) | 0.3.7 | [GitHub Release](https://github.com/ConcealNetwork/conceal-lib-js/releases/tag/v0.3.7) tarball | JavaScript and WebAssembly cryptographic primitives |
+| [conceal-wallet-sdk](https://github.com/ConcealNetwork/conceal-wallet-sdk) | 0.4.0 | [GitHub Release](https://github.com/ConcealNetwork/conceal-wallet-sdk/releases/tag/v0.4.0) tarball | A typed wallet SDK built on the library primitives |
 
 Install the published RPC client with an exact version:
 
@@ -45,8 +45,8 @@ npm install --save-exact conceal-api@0.8.8
 `conceal-lib-js` and `conceal-wallet-sdk` were not published in the public npm registry when this page was checked. Download the `.tgz` asset from the matching official GitHub Release, verify the asset you received, and install it from a local path:
 
 ```bash
-npm install --save-exact ./conceal-lib-js-0.3.3.tgz
-npm install --save-exact ./conceal-wallet-sdk-0.2.16.tgz
+npm install --save-exact ./conceal-lib-js-0.3.7.tgz
+npm install --save-exact ./conceal-wallet-sdk-0.4.0.tgz
 ```
 
 Do not treat those commands as compatibility guarantees. Check each package's engine requirement, package metadata, release notes, and dependency tree before adopting it.
