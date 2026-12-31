@@ -16,7 +16,7 @@ const tasks = [
   {
     title: 'Choose a wallet',
     description:
-      'Compare Desktop, Web, Android, Core CLI and experimental options.',
+      'Compare Desktop, Next Wallet, Android, Core CLI and experimental options.',
     href: '/docs/start-here/choose-a-wallet/',
     icon: WalletCards,
   },

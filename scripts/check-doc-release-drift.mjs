@@ -1,7 +1,6 @@
 export const DOCUMENTED_RELEASES = Object.freeze({
   Core: '6.8.1',
   Desktop: '6.8.2',
-  'Web Wallet': 'v2.1.4',
   Android: 'v6.2.0-f-droid',
   Guardian: 'v0.7.11',
   'Conceal API': '0.8.8',
@@ -13,8 +12,6 @@ export const OFFICIAL_RELEASE_ENDPOINTS = Object.freeze({
   Core: 'https://api.github.com/repos/ConcealNetwork/conceal-core/releases/latest',
   Desktop:
     'https://api.github.com/repos/ConcealNetwork/conceal-desktop/releases/latest',
-  'Web Wallet':
-    'https://api.github.com/repos/ConcealNetwork/conceal-web-wallet/releases/latest',
   Android:
     'https://api.github.com/repos/ConcealNetwork/conceal-wallet-cordova/releases/latest',
   Guardian:

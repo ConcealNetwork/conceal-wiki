@@ -170,7 +170,6 @@ test('exports every user guide without editorial status stamps', async () => {
     'docs/wallets/update-and-move',
     'docs/wallets/desktop',
     'docs/wallets/core-cli',
-    'docs/wallets/web',
     'docs/wallets/android',
     'docs/wallets/ios-pwa',
     'docs/wallets/paper-wallet',
@@ -200,6 +199,8 @@ test('exports every operator and developer guide without editorial status stamps
     'docs/run-a-node',
     'docs/developer-and-api',
     'docs/releases-and-verification',
+    'docs/roadmap-and-media',
+    'docs/historical/roadmap-and-media',
     'docs/wccx-bridge',
   ];
 
@@ -219,9 +220,11 @@ test('exports every operator and developer guide without editorial status stamps
 test('exports research and retired-product notices with direct warnings', async () => {
   const routes = [
     'docs/research',
+    'docs/faq',
+    'docs/donate',
     'docs/historical',
+    'docs/historical/web-wallet',
     'docs/historical/conceal-live',
-    'docs/historical/roadmap-and-media',
     'docs/historical/conceal-id',
     'docs/historical/conceal-pay',
   ];

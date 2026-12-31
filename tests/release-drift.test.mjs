@@ -31,7 +31,6 @@ test('uses the exact Task 2 release-tag snapshot', () => {
   assert.deepEqual(DOCUMENTED_RELEASES, {
     Core: '6.8.1',
     Desktop: '6.8.2',
-    'Web Wallet': 'v2.1.4',
     Android: 'v6.2.0-f-droid',
     Guardian: 'v0.7.11',
     'Conceal API': '0.8.8',
@@ -53,12 +52,6 @@ test('matches the release monitor map to the wallet and node documentation snaps
           'Desktop',
           '../content/docs/wallets/desktop.mdx',
           /Desktop (\d+\.\d+\.\d+)/,
-        ],
-        [
-          'Web Wallet',
-          '../content/docs/wallets/web.mdx',
-          /Web Wallet (\d+\.\d+\.\d+)/,
-          'v',
         ],
         [
           'Android',

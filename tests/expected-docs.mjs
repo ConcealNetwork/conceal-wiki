@@ -46,11 +46,6 @@ export const EXPECTED_DOCS = Object.freeze([
     status: 'Current',
   },
   {
-    source: 'content/docs/wallets/web.mdx',
-    route: 'docs/wallets/web',
-    status: 'Current',
-  },
-  {
     source: 'content/docs/wallets/android.mdx',
     route: 'docs/wallets/android',
     status: 'Current',
@@ -146,6 +141,11 @@ export const EXPECTED_DOCS = Object.freeze([
     status: 'Historical',
   },
   {
+    source: 'content/docs/historical/web-wallet.mdx',
+    route: 'docs/historical/web-wallet',
+    status: 'Historical',
+  },
+  {
     source: 'content/docs/historical/conceal-live.mdx',
     route: 'docs/historical/conceal-live',
     status: 'Historical',
@@ -162,8 +162,18 @@ export const EXPECTED_DOCS = Object.freeze([
   },
   { source: 'content/docs/faq.mdx', route: 'docs/faq', status: 'Current' },
   {
+    source: 'content/docs/donate.mdx',
+    route: 'docs/donate',
+    status: 'Current',
+  },
+  {
+    source: 'content/docs/roadmap-and-media.mdx',
+    route: 'docs/roadmap-and-media',
+    status: 'Current',
+  },
+  {
     source: 'content/docs/historical/roadmap-and-media.mdx',
     route: 'docs/historical/roadmap-and-media',
-    status: 'Historical',
+    status: 'Current',
   },
 ]);

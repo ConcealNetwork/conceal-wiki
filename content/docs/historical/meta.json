@@ -2,9 +2,9 @@
   "title": "Retired Products",
   "pages": [
     "index",
+    "web-wallet",
     "conceal-live",
     "conceal-id",
-    "conceal-pay",
-    "roadmap-and-media"
+    "conceal-pay"
   ]
 }

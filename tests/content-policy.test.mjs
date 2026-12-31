@@ -22,11 +22,13 @@ const expectedNavigation = [
   'developer-and-api',
   'wccx-bridge',
   'releases-and-verification',
+  'roadmap-and-media',
   'troubleshooting',
   'support',
   'glossary',
   'research',
   'faq',
+  'donate',
   'historical',
 ];
 const taskTwoSources = [
@@ -37,7 +39,6 @@ const taskTwoSources = [
   'content/docs/wallets/update-and-move.mdx',
   'content/docs/wallets/desktop.mdx',
   'content/docs/wallets/core-cli.mdx',
-  'content/docs/wallets/web.mdx',
   'content/docs/wallets/android.mdx',
   'content/docs/wallets/ios-pwa.mdx',
   'content/docs/wallets/next-wallet.mdx',
@@ -57,10 +58,10 @@ const taskThreeSources = [
 const taskFourSources = [
   'content/docs/research.mdx',
   'content/docs/historical/index.mdx',
+  'content/docs/historical/web-wallet.mdx',
   'content/docs/historical/conceal-live.mdx',
   'content/docs/historical/conceal-id.mdx',
   'content/docs/historical/conceal-pay.mdx',
-  'content/docs/historical/roadmap-and-media.mdx',
 ];
 const walletSafetyPatterns = [
   /(?:seed phrase|mnemonic)\s*(?:example|:|\[)/i,
@@ -194,8 +195,15 @@ test('keeps retired-product notices direct and non-operational', async () => {
   assert.match(concealLive, /discontinued/i);
   assert.match(concealLive, /do not use old setup/i);
 
+  const webWallet = await readFile(
+    path.resolve('content/docs/historical/web-wallet.mdx'),
+    'utf8',
+  );
+  assert.match(webWallet, /retired/i);
+  assert.match(webWallet, /do not use old Web Wallet/i);
+
   const roadmapAndMedia = await readFile(
-    path.resolve('content/docs/historical/roadmap-and-media.mdx'),
+    path.resolve('content/docs/roadmap-and-media.mdx'),
     'utf8',
   );
   assert.match(roadmapAndMedia, /release history/i);
@@ -258,7 +266,6 @@ test('links wallet choices to current internal guides in present tense', async (
   for (const route of [
     'desktop',
     'core-cli',
-    'web',
     'android',
     'ios-pwa',
     'next-wallet',
@@ -360,10 +367,10 @@ test('describes Next Wallet as the redesigned Web Wallet with a Desktop fallback
   assert.equal(await fileExists(nextWallet), true, 'Next Wallet guide');
   if (!(await fileExists(nextWallet))) return;
   const source = await readFile(nextWallet, 'utf8');
-  assert.match(source, /redesigned successor to the Web Wallet/i);
+  assert.match(source, /current browser wallet/i);
   assert.match(source, /wallet-sdk/i);
   assert.match(source, /prefer the Desktop wallet/i);
-  assert.match(source, /same device exposure/i);
+  assert.match(source, /browser profile are part of the wallet/i);
   assert.match(source, /## Browser setup/);
   assert.doesNotMatch(source, /experimental and unaudited/i);
 });
